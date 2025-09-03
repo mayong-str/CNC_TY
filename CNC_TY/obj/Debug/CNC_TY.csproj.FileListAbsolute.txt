@@ -1,0 +1,15 @@
+D:\Item\CNC\CNC_TY\CNC_TY\bin\Debug\CNC_TY.exe.config
+D:\Item\CNC\CNC_TY\CNC_TY\bin\Debug\CNC_TY.exe
+D:\Item\CNC\CNC_TY\CNC_TY\bin\Debug\CNC_TY.pdb
+D:\Item\CNC\CNC_TY\CNC_TY\obj\Debug\CNC_TY.csproj.AssemblyReference.cache
+D:\Item\CNC\CNC_TY\CNC_TY\obj\Debug\CNC_TY.Properties.Resources.resources
+D:\Item\CNC\CNC_TY\CNC_TY\obj\Debug\CNC_TY.csproj.GenerateResource.cache
+D:\Item\CNC\CNC_TY\CNC_TY\obj\Debug\CNC_TY.csproj.CoreCompileInputs.cache
+D:\Item\CNC\CNC_TY\CNC_TY\obj\Debug\CNC_TY.exe
+D:\Item\CNC\CNC_TY\CNC_TY\obj\Debug\CNC_TY.pdb
+D:\Item\CNC\CNC_TY\CNC_TY\bin\Debug\AntdUI.dll
+D:\Item\CNC\CNC_TY\CNC_TY\bin\Debug\AntdUI.xml
+D:\Item\CNC\CNC_TY\CNC_TY\obj\Debug\CNC_TY.csproj.Up2Date
+D:\Item\CNC\CNC_TY\CNC_TY\obj\Debug\CNC_TY.FormMain.resources
+D:\Item\CNC\CNC_TY\CNC_TY\bin\Debug\Newtonsoft.Json.dll
+D:\Item\CNC\CNC_TY\CNC_TY\bin\Debug\Newtonsoft.Json.xml
